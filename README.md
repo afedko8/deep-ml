@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**1** solved · 0 problems · 0 labs · 1 math · 0 intuition
+**2** solved · 1 problems · 0 labs · 1 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://afedko8.github.io/deep-ml/) to replay this filling in over time.
+
+## Problems
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Build Vocabulary from Token List](https://www.deep-ml.com/problems/941) | easy | 2026-12-24 | [solution](problems/0941-build-vocabulary-from-token-list) |
 
 ## Math
 
